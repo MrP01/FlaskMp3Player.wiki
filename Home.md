@@ -7,6 +7,7 @@
 `python3 Main.py --host=localhost --port=8000 --path=.`  
 
 **Where the values have to be:**  
-host - a String, default "localhost"  
-port - an Integer (0-64000), default 8000  
-path - a String representing the path, where the mp3 files are located (e.g. ~/Music), multiple paths can also  be separated by commas, default "." (which is the local directory)  
+_host_ - a String, default "localhost"  
+_port_ - an Integer (0-64000), default 8000  
+_path_ - a String representing the path, where the mp3 files are located (e.g. ~/Music), multiple paths can also  be separated by commas, defaults to "." (which is the local directory)  
+It also walks over all subdirectories of path.
